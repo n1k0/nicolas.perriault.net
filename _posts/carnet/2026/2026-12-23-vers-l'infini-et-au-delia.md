@@ -1,11 +1,11 @@
 ---
 title: Vers l'infini et au-delia
-excerpt: Je cherche mes prochaines missions
 lang: fr
 date: 2026-12-23
 category: carnet
 tags: job changement life ia work
 image: 
+redirect_from: /ia/
 ---
 
 
